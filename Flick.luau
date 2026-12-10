@@ -1,6 +1,4 @@
--- Chorus Flicker | Robust edition
--- Client-side. Optional capabilities degrade independently.
--- No PlaceId or UniverseId checks. No guarantee outside a compatible Roblox client.
+-- Chorus Flicker
 
 local Config = {
     FollowTimeMs = 500, RotationSpeed = 1800, RightMargin = 12,
